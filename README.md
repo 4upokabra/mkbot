@@ -8,9 +8,11 @@
 python -m venv .venv
 . .venv/Scripts/activate  # Windows PowerShell
 pip install -r requirements.txt
-copy env.example .env
+copy .env.example .env
 # заполните .env значениями API_ID, API_HASH, BOT_TOKEN, DATABASE_URL
 ```
+
+Реальные токены нельзя записывать в файл .env.example.
 
 ### Запуск
 
